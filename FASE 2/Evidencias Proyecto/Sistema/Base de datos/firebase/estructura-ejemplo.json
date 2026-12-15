@@ -1,0 +1,37 @@
+{
+  "stations": {
+    "agrosense-01": {
+      "config": {
+        "autoIrrigation": true,
+        "activationThreshold": 30,
+        "deactivationThreshold": 60,
+        "maxPumpSeconds": 120,
+        "manualPump": false,
+        "readingIntervalSec": 10,
+        "updatedAt": 1792104014443
+      },
+      "status": {
+        "firmware": "agrosense-sensors-1.0",
+        "lastSeen": 1792104257294,
+        "pumpOn": false,
+        "pumpMode": "auto",
+        "rssi": -20,
+        "sht3xConnected": true,
+        "as7262Connected": false
+      },
+      "readings": {
+        "-P40hKMyXv3NHHVBccX6": {
+          "ts": 1792103765502,
+          "temperature": 23.33,
+          "airHumidity": 58.17,
+          "soilMoisture": 25.06,
+          "soilRaw": 2599,
+          "mq135": { "raw": 464, "adcVoltage": 0.464, "sensorVoltage": 0.696 },
+          "spectral": { "violet": 0, "blue": 0, "green": 0, "yellow": 0, "orange": 0, "red": 0, "total": 0 },
+          "pumpOn": false,
+          "pumpMode": "auto"
+        }
+      }
+    }
+  }
+}
